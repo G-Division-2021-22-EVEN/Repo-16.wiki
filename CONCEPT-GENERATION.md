@@ -1,13 +1,19 @@
 # Concept Generation
 
 ## Function Tree
-|  Functions  |  Sub Function  |
-|-------------|--------------------|
-|Launching the marbles| Marbles rolling topsy-turvy|
-|Marbles changing its direction accordingly| reverting of marbles|
-|Identifying the marbles|
-|song plays when the marbles rolls|
-|Indication of machine status| 
+|Sl.no| Functions  |  Sub Function  |
+|-----|--------|-------------------|
+|1|Handling machine| Sense the marbles|
+|                | Store the marbles|
+|                |Moves the marbles|
+|                |One marble at a time|
+|                 |Count the marbles|
+|                |Place the marble accorgingly|
+|2|Machine Holding|Hold the machine firmly|
+|                 |Case the entire machine|
+|3|Indications|Switched on |
+|             |Swithed off|
+|             |Give buzzer after marbles complete one cycle|
 
 ## Morphological chart
 |Functions/Sub functions| MEAN 1 | MEAN 2 | MEAN 3 |
