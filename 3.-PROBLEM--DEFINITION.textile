@@ -19,7 +19,9 @@ Design a semi-automatic/automatic marble running machine with an aesthetic look 
 |11|Any other specific requirements?             |Music should be added and it should be creative             |Function      |
 |12|How will the ball change its direction? |With the help of navigators|   Function|
 
+### Problem Definition 1.1
 
+Design a semiautomatic/automatic model that is aesthetically attractive, user friendly, portable .
 
 |Sl no| Objectives|  
 |-----|-----------|
@@ -30,6 +32,3 @@ Design a semi-automatic/automatic marble running machine with an aesthetic look 
 
 
 
-### Problem Definition 1.1
-
-Design a semiautomatic/automatic model that is aesthetically attractive, user friendly, portable .
