@@ -6,10 +6,10 @@ Design a semi-automatic/automatic marble running machine with an aesthetic look 
 
 |SL.NO| QUESTIONS        |ANSWERS    |OBJECTIVES/FUNCTIONS/CONSTRAINTS |
 |-----|------------------|-----------|---------------------------------|
-|1|What is your budget? |4000|Constraints|
+|1|What is your budget? |4000 RS|Constraints|
 |2|What is the time duration to complete the project?|3 months| Constraints|
 |3|What should be the maximum weight of the model?|Around 1.3kg|Constraint|
-|4|What should be the size of the model ?|1*1*1 feet| Constraint|
+|4|What should be the size of the model ?|1*1*1 cubic feet| Constraint|
 |5|What materials should be used in making the model?|Cardboard| Objective|
 |6|The model should be fixed or portable?|Portable| Objective|
 |7|What should be the size of the marble?               |Diameter 2cm          |Constraint       |
