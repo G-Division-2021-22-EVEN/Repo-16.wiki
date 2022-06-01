@@ -2,6 +2,8 @@ Design a semi-automatic/automatic marble running machine with an aesthetic look 
  
  3.1Question and Answers with Client
 
+
+
 |SL.NO| QUESTIONS        |ANSWERS    |OBJECTIVES/FUNCTIONS/CONSTRAINTS |
 |-----|------------------|-----------|---------------------------------|
 |1|What is your budget? |4000|Constraints|
