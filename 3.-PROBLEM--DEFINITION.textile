@@ -1,3 +1,17 @@
 Design a semi-automatic/automatic marble running machine with an aesthetic look being user friendly, portable and which must be played using marbles. The build quality of the machine should be durable. The machine should be of size 1*1*1 feet , the budget must be under rupees 3000.There should be stable movement and restoration of the marbles. 
  
 
+|SL.NO| QUESTIONS        |ANSWERS    |OBJECTIVES/FUNCTIONS/CONSTRAINTS |
+|-----|------------------|-----------|---------------------------------|
+|1|What is your budget? |4000|Constraints|
+|2|What is the time duration to complete the project?|3 months| Constraints|
+|3|What should be the maximum weight of the model?|Around 1.3kg|Constraint|
+|4|What should be the size of the model ?|1*1*1 feet| Constraint|
+|5|What materials should be used in making the model?|Cardboard| Objective|
+|6|The model should be fixed or portable?|Portable| Objective|
+|7|What should be the size of the marble?               |Diameter 2cm          |Constraint       |
+|8|How will the model start its operation?                     |When touched         |Function        |
+|9|Model should be automatic or manual?                     |Automatic          |Function        |
+|10|What should be the main benefit of the model?                     |Attractive and durable        |Objective        |
+|11|Any other specific requirements?             |Music should be added and it should be creative             |Function      |
+|12|How will the ball change its direction? |With the help of navigators|   Function|
