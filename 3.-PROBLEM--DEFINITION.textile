@@ -6,7 +6,7 @@ Design a semi-automatic/automatic marble running machine with an aesthetic look 
 
 |SL.NO| QUESTIONS        |ANSWERS    |OBJECTIVES/FUNCTIONS/CONSTRAINTS |
 |-----|------------------|-----------|---------------------------------|
-|1|What is your budget? |4000 RS|Constraints|
+|1|What is your budget? |4000 RS| Constraints|
 |2|What is the time duration to complete the project?|3 months| Constraints|
 |3|What should be the maximum weight of the model?|Around 1.3kg|Constraint|
 |4|What should be the size of the model ?|1*1*1 cubic feet| Constraint|
@@ -18,3 +18,18 @@ Design a semi-automatic/automatic marble running machine with an aesthetic look 
 |10|What should be the main benefit of the model?                     |Attractive and durable        |Objective        |
 |11|Any other specific requirements?             |Music should be added and it should be creative             |Function      |
 |12|How will the ball change its direction? |With the help of navigators|   Function|
+
+
+
+|Sl no| Objectives|  
+|-----|-----------|
+|1| It should be aesthetically attractive|
+|2| Machine should be automatic or semiautomatic|
+|3| It should be portable|
+
+
+
+
+### Problem Definition 1.1
+
+Design a semiautomatic/automatic model that is aesthetically attractive, user friendly, portable .
